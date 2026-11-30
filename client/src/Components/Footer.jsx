@@ -5,8 +5,8 @@ import { Linkedin, Github, Instagram, Code } from 'lucide-react';
 
 const Footer = () => {
   const links = [
-    { href: "https://www.linkedin.com/in/shardendumishra22/", icon: Linkedin, label: "LinkedIn" },
-    { href: "https://leetcode.com/u/ShardenduMishra22/", icon: Code, label: "LeetCode" },
+    { href: "https://www.linkedin.com/in/mishrashardendu22/", icon: Linkedin, label: "LinkedIn" },
+    { href: "https://leetcode.com/u/MishraShardendu22/", icon: Code, label: "LeetCode" },
     { href: "https://github.com/ShardenduMishra22", icon: Github, label: "GitHub" },
     { href: "https://www.instagram.com/shardendumishra22?igsh=NHAyZWlvODF1cWs0", icon: Instagram, label: "Instagram" },
   ];
